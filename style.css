@@ -1,0 +1,227 @@
+/* Couleurs : bleu nuit #1f2a52, rose #d6537a, rose clair #fde8ee, fond #fffaf8 */
+
+/* ===== Base ===== */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #fffaf8;
+    color: #1f2a52;
+    line-height: 1.7;
+}
+a { color: #d6537a; font-weight: 600; }
+a:hover { color: #1f2a52; }
+
+/* ===== En-tête et menu ===== */
+header {
+    background-color: #1f2a52;
+    padding: 0 30px;
+    overflow: hidden;
+}
+.logo { float: left; margin: 8px 0; color: white; font-weight: 600; }
+.logo-photo {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: 3px solid #d6537a;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+nav { float: right; }
+nav ul { list-style-type: none; margin: 0; padding: 0; }
+nav li { float: left; padding: 20px 3px; }
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
+    padding: 7px 9px;
+    border-radius: 20px;
+}
+nav a:hover { background-color: #d6537a; color: white; }
+
+/* ===== Titres ===== */
+main { min-height: 620px; }
+.bandeau {
+    background-image: linear-gradient(to right, #fde8ee, #e9ecfb);
+    text-align: center;
+    padding: 40px 10%;
+}
+.bandeau h1 { font-size: 38px; margin: 0; }
+.bandeau p { margin: 5px 0 0; color: #5b6282; }
+.contenu {
+    width: 82%;
+    max-width: 1050px;
+    margin: auto;
+    padding: 40px 0;
+    overflow: hidden;
+}
+
+/* ===== Accueil ===== */
+.accueil {
+    background-image: linear-gradient(to bottom right, #fde8ee, #e9ecfb);
+    padding: 60px 10%;
+    overflow: hidden;
+}
+.accueil-texte { float: left; width: 56%; }
+.accueil h1 { font-size: 46px; line-height: 1.2; margin: 0 0 15px; }
+.accueil h1 em { color: #d6537a; font-style: normal; }
+.accueil-photo { float: right; width: 36%; text-align: center; margin: 0; }
+.accueil-photo img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 8px solid white;
+    box-shadow: 0 15px 35px rgba(31, 42, 82, 0.25);
+}
+figcaption { font-size: 14px; color: #5b6282; margin-top: 8px; }
+
+/* ===== Boutons ===== */
+.bouton {
+    display: inline-block;
+    margin-bottom: 8px;
+    background-color: #d6537a;
+    color: white;
+    border: 2px solid #d6537a;
+    border-radius: 30px;
+    padding: 11px 26px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    margin-right: 8px;
+}
+.bouton:hover { background-color: #1f2a52; border-color: #1f2a52; color: white; }
+.bouton-clair { background-color: transparent; color: #d6537a; }
+
+/* ===== Cartes ===== */
+.carte, .temoignage {
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(31, 42, 82, 0.1);
+}
+.carte {
+    float: left;
+    width: 25%;
+    min-height: 150px;
+    margin: 0 1.3% 25px;
+    padding: 20px 2.5%;
+    border-top: 6px solid #d6537a;
+    text-align: center;
+    position: relative;
+}
+.trois-cartes .carte { min-height: 220px; }
+.trois-cartes .carte:nth-child(3n+1) { clear: left; }
+.carte:hover { top: -6px; border-top-color: #1f2a52; }
+.carte h2, .carte h3 { font-size: 20px; margin: 5px 0; }
+.temoignage { padding: 30px 40px; border-left: 6px solid #d6537a; }
+
+/* ===== Parcours ===== */
+.etape {
+    background-color: white;
+    border-left: 6px solid #d6537a;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(31, 42, 82, 0.08);
+    padding: 18px 28px;
+    margin-bottom: 22px;
+}
+.etape h2 { font-size: 21px; margin: 0; }
+.etape h3 { font-size: 15px; font-weight: 400; margin: 0; }
+.annee { color: #d6537a; font-weight: 700; margin: 0; }
+
+/* ===== Tableaux ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 6px 18px rgba(31, 42, 82, 0.08);
+}
+caption { font-size: 21px; font-weight: 700; padding: 10px; }
+th { background-color: #1f2a52; color: white; }
+th, td { padding: 14px; text-align: left; border-bottom: 1px solid #f1dde3; }
+tr:hover td { background-color: #fde8ee; }
+
+/* ===== Qualités ===== */
+.pastilles { list-style-type: none; padding: 0; overflow: hidden; }
+.pastilles li {
+    float: left;
+    background-color: #fde8ee;
+    border-radius: 30px;
+    padding: 8px 20px;
+    margin: 0 10px 10px 0;
+    font-weight: 600;
+}
+
+/* ===== Quiz ===== */
+fieldset {
+    background-color: white;
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(31, 42, 82, 0.08);
+    padding: 18px 22px;
+    margin-bottom: 18px;
+}
+legend {
+    background-color: #1f2a52;
+    color: white;
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-weight: 600;
+}
+#note {
+    width: 110px;
+    padding: 6px;
+    font-size: 20px;
+    font-weight: 700;
+    border: 2px solid #d6537a;
+    border-radius: 10px;
+}
+#correction { display: none; }   /* affichée après la validation */
+
+/* texte à remplacer avant de rendre le projet */
+.a-completer { background-color: #fff3a3; }
+
+/* ===== Contact ===== */
+.infos { float: left; width: 36%; }
+.formulaire { float: right; width: 58%; }
+.formulaire label { font-weight: 600; }
+.formulaire input, .formulaire textarea {
+    width: 93%;
+    padding: 10px;
+    margin: 4px 0 14px;
+    border: 1px solid #e5d3da;
+    border-radius: 10px;
+    font-family: inherit;
+}
+.formulaire .bouton { width: 180px; }
+
+/* ===== Pied de page ===== */
+footer {
+    background-color: #1f2a52;
+    color: #c9cde0;
+    text-align: center;
+    padding: 18px;
+    font-size: 13px;
+}
+footer p { margin: 4px 0; }
+footer a { color: #f6a9bf; }
+footer a:hover { color: white; }
+
+/* ===== Écrans moyens ===== */
+@media only screen and (max-width: 1100px) {
+    .logo, nav { float: none; }
+    nav li { padding: 6px 1px 10px; }
+}
+
+/* ===== Téléphone ===== */
+@media only screen and (max-width: 600px) {
+    .accueil-texte, .accueil-photo, .infos, .formulaire, .carte {
+        float: none;
+        width: 90%;
+    }
+    .accueil-photo { margin: 30px auto 0; }
+    .accueil-photo img { width: 220px; height: 220px; }
+    .accueil h1, .bandeau h1 { font-size: 30px; }
+    .accueil, .bandeau { padding: 30px 5%; }
+    th, td { padding: 8px; font-size: 13px; }
+}
